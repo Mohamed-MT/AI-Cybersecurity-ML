@@ -376,7 +376,6 @@ AI-Cybersecurity-ML-Portfolio/
 - Original datasets and PCAPs are omitted; obtain data from an authorized source and follow its handling requirements.
 - Reported results are tied to the specific datasets, features, preprocessing, and splits used in each experiment. They are learning results, not production detection guarantees.
 - Some notebooks represent different experiments or split configurations; metrics shown side by side should not be treated as a controlled benchmark unless the data split and evaluation conditions match.
-- AI tools were used as a study and debugging aid for explanations and troubleshooting. I reviewed the notebooks and reported results and take responsibility for the published work.
 
 ---
 
