@@ -1,0 +1,22 @@
+# Local datasets and captured traffic
+data/*.csv
+data/*.pcap
+data/*.pcapng
+data/*.exe
+data/*.dll
+data/*.bin
+*.csv
+*.pcap
+*.pcapng
+*.exe
+*.dll
+*.bin
+
+# Python / notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
