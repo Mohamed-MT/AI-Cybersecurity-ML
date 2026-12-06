@@ -18,7 +18,7 @@
 
 ---
 
-## About this portfolio
+## About this project
 
 This repository brings together practical work I completed while taking **IT 499/375 — Applications of AI in Cybersecurity**. It demonstrates how I applied Python, data analysis, and machine-learning techniques to cybersecurity problems involving network traffic, IoT devices, and malware.
 
